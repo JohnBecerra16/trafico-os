@@ -9,7 +9,7 @@
 - [x] Documentación de arquitectura (modelo de datos, arquitectura del sistema).
 - [x] Documentación de seguridad (línea base de seguridad).
 - [x] Backlog priorizado (este documento).
-- [ ] Resolución de la estructura de repositorio/git detectada (ver riesgos en el resumen entregado junto con esta documentación).
+- [x] Resolución de la estructura de repositorio/git detectada (se eliminó el `.git` accidental de nivel `DEV` y se aplanó `trafico-os/trafico-os` a `trafico-os/`, repo único conectado a `github.com/JohnBecerra16/trafico-os`).
 - [ ] Aprobación explícita del stack técnico propuesto (Next.js + TypeScript + Tailwind + Supabase + Vercel).
 - [ ] Definición de datos de prueba (dataset ficticio) antes de iniciar desarrollo.
 - [ ] Plan de implementación aprobado para pasar a Fase 1.
