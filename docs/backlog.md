@@ -10,9 +10,9 @@
 - [x] Documentación de seguridad (línea base de seguridad).
 - [x] Backlog priorizado (este documento).
 - [x] Resolución de la estructura de repositorio/git detectada (se eliminó el `.git` accidental de nivel `DEV` y se aplanó `trafico-os/trafico-os` a `trafico-os/`, repo único conectado a `github.com/JohnBecerra16/trafico-os`).
-- [ ] Aprobación explícita del stack técnico propuesto (Next.js + TypeScript + Tailwind + Supabase + Vercel).
+- [x] Aprobación explícita del stack técnico propuesto (Next.js + TypeScript + Tailwind + Supabase + Vercel) — aprobado tal cual el 2026-07-16.
 - [x] Definición de datos de prueba (dataset ficticio) antes de iniciar desarrollo — ver [data/10-test-data-plan.md](data/10-test-data-plan.md).
-- [ ] Plan de implementación aprobado para pasar a Fase 1.
+- [x] Plan de implementación aprobado para pasar a Fase 1 — Fase 0 cerrada, lista para iniciar Fase 1 (ver detalle de tareas en la sección "Fase 1 — MVP manual" de este documento).
 
 ## Fase 1 — MVP manual (sistema nervioso)
 
