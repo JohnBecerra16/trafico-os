@@ -11,7 +11,7 @@
 - [x] Backlog priorizado (este documento).
 - [x] Resolución de la estructura de repositorio/git detectada (se eliminó el `.git` accidental de nivel `DEV` y se aplanó `trafico-os/trafico-os` a `trafico-os/`, repo único conectado a `github.com/JohnBecerra16/trafico-os`).
 - [ ] Aprobación explícita del stack técnico propuesto (Next.js + TypeScript + Tailwind + Supabase + Vercel).
-- [ ] Definición de datos de prueba (dataset ficticio) antes de iniciar desarrollo.
+- [x] Definición de datos de prueba (dataset ficticio) antes de iniciar desarrollo — ver [data/10-test-data-plan.md](data/10-test-data-plan.md).
 - [ ] Plan de implementación aprobado para pasar a Fase 1.
 
 ## Fase 1 — MVP manual (sistema nervioso)
