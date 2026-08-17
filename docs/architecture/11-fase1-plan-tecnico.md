@@ -47,8 +47,8 @@ Todo lo anterior queda reservado para la Fase 1B o fases posteriores, según [ba
 
 | Tecnología | Línea recomendada | Criterio |
 |---|---|---|
-| Next.js | **16.2.x** | App Router y Turbopack estable. El patch exacto se verificará y fijará antes de instalar. |
-| React / React DOM | **19.2.x** | Línea compatible con Next.js 16; se fijará el patch compatible al instalar. |
+| Next.js | **16.3.1** | Versión estable y corregida seleccionada al iniciar el scaffolding. Mantiene App Router y Turbopack estable. |
+| React / React DOM | **19.2.8** | Versión compatible fijada al iniciar el scaffolding. |
 | TypeScript | **5.x** | Tipado estricto para código y view models. |
 | Tailwind CSS | **4.x** | Estilos del esqueleto visual. |
 | Node.js | LTS compatible con Next.js 16 | Se verificará antes del scaffolding; Next.js 16 requiere Node.js 20.9 o superior. |
